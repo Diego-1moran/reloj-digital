@@ -1,0 +1,60 @@
+/* ======== GENERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ======== FONDO DE PAGINA ======== */
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: 
+    linear-gradient(135deg, rgba(15, 32, 39, 0.85), rgba(44, 83, 100, 0.85)),
+    url('fondo/1_w0lq7P0iCH71Q_Vs3puiNA.png') no-repeat top center;
+  background-size: 100% auto; 
+  color: #fff;
+  overflow: hidden;
+}
+
+
+/* ======== CONTENEDOR ======== */
+.contenedor {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 50px 80px;
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+/* ======== TÍTULO ======== */
+.titulo {
+  font-size: 28px;
+  color: #00e0ff;
+  text-shadow: 0 0 10px #00e0ff;
+  margin-bottom: 20px;
+}
+
+/* ======== RELOJ DIGITAL ======== */
+.reloj {
+  font-size: 90px;
+  letter-spacing: 6px;
+  font-weight: bold;
+  color: #00ffff;
+  text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+  animation: brillo 2s infinite alternate;
+}
+
+/* ======== ANIMACIÓN DE BRILLO ======== */
+@keyframes brillo {
+  from {
+    text-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff;
+  }
+  to {
+    text-shadow: 0 0 30px #00ffff, 0 0 60px #00ffff;
+  }
+}
